@@ -1,0 +1,28 @@
+2026-08-12T00:02:11 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=115ms
+2026-08-12T00:06:34 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=5ms
+2026-08-12T00:12:50 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=101ms
+2026-08-12T00:18:27 INFO [cache] Cache miss key=user:1102
+2026-08-12T00:24:39 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=4ms
+2026-08-12T00:31:52 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=122ms
+2026-08-12T00:38:14 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=6ms
+2026-08-13T00:01:05 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=120ms
+2026-08-13T00:03:10 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=5ms
+2026-08-13T00:05:22 WARN [worker-17] Connection pool exhausted tenant=shop-102, wait=812ms
+2026-08-13T00:07:41 ERROR [gateway] Downstream timeout provider=bank-a, api=/pay/confirm, elapsed=3201ms
+2026-08-13T00:09:15 WARN [worker-08] Connection pool exhausted tenant=shop-518, wait=943ms
+2026-08-13T00:11:30 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=110ms
+2026-08-13T00:13:44 WARN [worker-22] Connection pool exhausted tenant=shop-777, wait=1023ms
+2026-08-13T00:15:02 ERROR [gateway] Downstream timeout provider=bank-a, api=/pay/confirm, elapsed=2987ms
+2026-08-13T00:17:19 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=4ms
+2026-08-13T00:19:37 WARN [worker-09] Connection pool exhausted tenant=shop-333, wait=889ms
+2026-08-13T00:21:05 INFO [cache] Cache miss key=user:9931
+2026-08-13T00:22:12 INFO [cache] Cache miss key=user:4821
+2026-08-13T00:23:50 INFO [cache] Cache miss key=user:1290
+2026-08-13T00:25:33 INFO [cache] Cache miss key=user:7744
+2026-08-13T00:27:18 INFO [cache] Cache miss key=user:2093
+2026-08-13T00:29:41 ERROR [gateway] Downstream timeout provider=bank-a, api=/pay/confirm, elapsed=3105ms
+2026-08-13T00:31:09 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=98ms
+2026-08-13T00:33:27 WARN [worker-11] Connection pool exhausted tenant=shop-102, wait=765ms
+2026-08-13T00:35:44 INFO [gateway] Request completed method=GET, path=/health, status=200, elapsed=6ms
+2026-08-13T00:37:02 INFO [cache] Cache miss key=user:5567
+2026-08-13T00:40:15 INFO [gateway] Request completed method=POST, path=/pay/confirm, status=200, elapsed=134ms
